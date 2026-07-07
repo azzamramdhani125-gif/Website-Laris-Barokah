@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <link rel="icon"
+href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥟</text></svg>">
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    />
+    <meta name="theme-color" content="#000" />
+    <meta name="msapplication-navbutton-color" content="#000" />
+    <meta content="yes" name="apple-mobile-web-app-capable" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#000" />
+    <meta
+      name="description"
+      content="Sistem Informasi Penjualan Toko UMKM Laris Barokah. Menyediakan berbagai pilihan jajanan pasar dan gorengan lezat setiap hari."
+    />
+    <meta
+      name="keywords"
+      content="laris barokah, toko kue, gorengan, jajanan pasar, pekanbaru, umkm"
+    />
+    <meta name="author" content="Mohammad Azzam Ramdhani" />
+    <link
+      rel="shortcut icon"
+      href="assets/images/logo/logo.svg"
+      type="image/x-icon"
+    />
+    <title>
+      Laris Barokah - Sistem Informasi Penjualan Toko UMKM
+    </title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <div class="logo">
+          <h3 onclick="window.location.href=''">
+            <!-- Mengubah icon burger menjadi icon kue tradisional -->
+            <i class="fa-solid fa-cookie fa-bounce" style="color: #c7a17a"></i>&nbsp;Laris Barokah
+          </h3>
+        </div>
+        <nav class="navigation">
+          <h3 class="pb-2 brand d-none" onclick="window.location.href=''">
+            <i class="fa-solid fa-cookie fa-bounce" style="color: #c7a17a"></i>&nbsp;Laris Barokah
+          </h3>
+          <li>
+            <a
+              class="active"
+              href="#"
+              id="home-nav"
+              onclick="scrollToSection(event, 'home', 'home-nav')"
+              ><i class="fa-solid fa-house"></i>&ensp;Beranda</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              id="product-nav"
+              onclick="scrollToSection(event, 'products', 'product-nav')"
+            ><i class="fa-solid fa-cookie-bite"></i>&ensp;Daftar Produk</a>
+          </li>
+          <li>
+            <a
+              href="#"
+              id="service-nav"
+              onclick="scrollToSection(event, 'faq', 'service-nav')"
+              ><i class="fa-solid fa-user-gear"></i>&ensp;Layanan</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              id="order-nav"
+              onclick="scrollToSection(event, 'services', 'order-nav')"
+              ><i class="fa-solid fa-cart-shopping"></i>&ensp;Pemesanan</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              id="about-us"
+              onclick="scrollToSection(event, 'about', 'about-us')"
+              ><i class="fa-solid fa-users"></i>&ensp;Tentang Kami</a
+            >
+          </li>
+        </nav>
+        <div class="bars">
+          <img
+            src="assets/images/others/menu.png"
+            alt="hamburger-menu"
+            class="bar"
+          />
+        </div>
+      </div>
+    </header>
+    <div class="home-section" id="home">
+      <div class="home-content">
+        <h1 style="color: #edf2f7">
+          Jajanan Hangat,<br />
+          Tradisi Rasa Kuliner <br />Nusantara
+        </h1>
+        <p>Tersedia Aneka Gorengan Gurih & Kue Tradisional yang Dibuat Baru Setiap Hari</p>
+        <div class="home-links">
+          <div class="first">
+            <a
+              href="#"
+              icon-mode
+              onclick="scrollToSection(event, 'products', 'product-nav')"
+              >Lihat Menu</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-shop" id="products">
+      <div class="shop-links">
+        <div><h2>Daftar Produk</h2></div>
+        <div class="links">
+          <li
+            class="active link-menu"
+            onclick="setActive(this)"
+            data-filter="all"
+          >
+            Semua
+          </li>
+          <li
+            class="link-menu"
+            data-filter=".gorengan"
+            onclick="setActive(this)"
+          >
+            Gorengan
+          </li>
+          <li
+            class="link-menu"
+            data-filter=".jajanan-pasar"
+            onclick="setActive(this)"
+          >
+            Jajanan Pasar
+          </li>
+          <li
+            class="link-menu"
+            data-filter=".kue-basah"
+            onclick="setActive(this)"
+          >
+            Kue Basah
+          </li>
+        </div>
+      </div>
+    <div class="shop-flex consts">
+        <div class="shop1 mix gorengan">
+          <div class="shop-image">
+            <img src="assets/images/products/Risoles.png" alt="Risoles" />
+          </div>
+          <h2>Risoles</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 2.000</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(283)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Risoles', 2000)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix gorengan">
+          <div class="shop-image">
+            <img src="assets/images/products/Pastel.png" alt="Pastel" />
+          </div>
+          <h2>Pastel</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 2.500</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(999+)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Pastel', 2500)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix gorengan">
+          <div class="shop-image">
+            <img src="assets/images/products/Tahu-isi.png" alt="Tahu Isi" />
+          </div>
+          <h2>Tahu Isi</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 2.000</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(452)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Tahu Isi', 2000)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix gorengan">
+          <div class="shop-image">
+            <img src="assets/images/products/Bakwan-Sayur.png" alt="Bakwan Sayur" />
+          </div>
+          <h2>Bakwan Sayur</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 2.000</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(459)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Bakwan Sayur', 2000)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix jajanan-pasar">
+          <div class="shop-image">
+            <img src="assets/images/products/Onde-Onde.png" alt="Onde-Onde" />
+          </div>
+          <h2>Onde-Onde</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 2.500</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(999+)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Onde-Onde', 2500)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix jajanan-pasar">
+          <div class="shop-image">
+            <img src="assets/images/products/Lemper-Ayam.png" alt="Lemper Ayam" />
+          </div>
+          <h2>Lemper Ayam</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 3.000</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(879)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Lemper Ayam', 3000)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix jajanan-pasar">
+          <div class="shop-image">
+            <img src="assets/images/products/Kue-Bugis.png" alt="Kue Bugis" />
+          </div>
+          <h2>Kue Bugis</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 2.500</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(785)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Kue Bugis', 2500)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix jajanan-pasar">
+          <div class="shop-image">
+            <img src="assets/images/products/Putu-Ayu.png" alt="Putu Ayu" />
+          </div>
+          <h2>Putu Ayu</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 2.000</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(352)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Putu Ayu', 2000)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix kue-basah">
+          <div class="shop-image">
+            <img src="assets/images/products/Bubur-KetanHitam.png" alt="Bubur Ketan Hitam" />
+          </div>
+          <h2>Bubur Ketan Hitam</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 8.000</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(999+)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Bubur Ketan Hitam', 8000)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix kue-basah">
+          <div class="shop-image">
+            <img src="assets/images/products/Bubur-KacangHijau.png" alt="Bubur Kacang Hijau" />
+          </div>
+          <h2>Bubur Kacang Hijau</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 8.000</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(87)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Bubur Kacang Hijau', 8000)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix kue-basah">
+          <div class="shop-image">
+            <img src="assets/images/products/Bubur-Sumsum.png" alt="Bubur Sumsum" />
+          </div>
+          <h2>Bubur Sumsum</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 8.000</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(42)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Bubur Sumsum', 8000)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+
+        <div class="shop1 mix gorengan">
+          <div class="shop-image">
+            <img src="assets/images/products/Bakwan-Jagung.png" alt="Bakwan Jagung" />
+          </div>
+          <h2>Bakwan Jagung</h2>
+          <div class="d-flex justify-content-between">
+            <article>Rp 2.000</article>
+            <div class="d-flex mb-3 align-items-center gap-1 justify-content-center">
+              <div class="stars mb-0 d-flex align-items-center gap-1">
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+                <i class="fas fa-star gold"></i>
+              </div>
+              <div style="font-size: 12px">(644)</div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-custom w-100"
+            onclick="addToCart('Bakwan Jagung', 2000)"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>&ensp;Beli Sekarang
+          </button>
+        </div>
+      </div>
+    <div class="bg-menu" id="menu">
+      <div class="menu-title">
+        <section>Pricelist</section>
+        <h2>Paket Khusus Acara</h2>
+        <hr />
+      </div>
+      <div class="menu-flex">
+        <!-- PAKET 1 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Snack Box A', 15000)">
+          <div class="small-image">
+            <img src="assets/images/products/SnackBoxA.png" alt="" />
+          </div>
+          <div><h4>Snack Box A</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 15.000</h4></div>
+        </div>
+        <!-- PAKET 2 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Snack Box B', 20000)">
+          <div class="small-image">
+            <img src="assets/images/products/SnackBoxB.png" alt="" />
+          </div>
+          <div><h4>Snack Box B</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 20.000</h4></div>
+        </div>
+        <!-- PAKET 3 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Snack Box C', 25000)">
+          <div class="small-image">
+            <img src="assets/images/products/SnackBoxC.png" alt="" />
+          </div>
+          <div><h4>Snack Box C</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 25.000</h4></div>
+        </div>
+        <!-- PAKET 4 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Paket 25 pcs', 62500)">
+          <div class="small-image">
+            <img src="assets/images/products/Paket25pcs.png" alt="" />
+          </div>
+          <div><h4>Paket 25 pcs</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 62.500</h4></div>
+        </div>
+        <!-- PAKET 5 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Paket 50 pcs', 125000)">
+          <div class="small-image">
+            <img src="assets/images/products/Paket50pcs.png" alt="" />
+          </div>
+          <div><h4>Paket 50 pcs</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 125.000</h4></div>
+        </div>
+        <!-- PAKET 6 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Paket 100 pcs', 250000)">
+          <div class="small-image">
+            <img src="assets/images/products/Paket100pcs.png" alt="" />
+          </div>
+          <div><h4>Paket 100 pcs</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 250.000</h4></div>
+        </div>
+        <!-- PAKET 7 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Gorengan 25 pcs', 50000)">
+          <div class="small-image">
+            <img src="assets/images/products/Gorengan25pcs.png" alt="" />
+          </div>
+          <div><h4>Gorengan 25 pcs</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 50.000</h4></div>
+        </div>
+        <!-- PAKET 8 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Gorengan 50 pcs', 100000)">
+          <div class="small-image">
+            <img src="assets/images/products/Gorengan50pcs.png" alt="" />
+          </div>
+          <div><h4>Gorengan 50 pcs</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 100.000</h4></div>
+        </div>
+        <!-- PAKET 9 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Gorengan 100 pcs', 200000)">
+          <div class="small-image">
+            <img src="assets/images/products/Gorengan100pcs.png" alt="" />
+          </div>
+          <div><h4>Gorengan 100 pcs</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 200.000</h4></div>
+        </div>
+        <!-- PAKET 10 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Mix A', 125000)">
+          <div class="small-image">
+            <img src="assets/images/products/MixA.png" alt="" />
+          </div>
+          <div><h4>Mix A</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 125.000</h4></div>
+        </div>
+        <!-- PAKET 11 -->
+        <div class="menu1" style="cursor: pointer;" onclick="addToCart('Mix B', 225000)">
+          <div class="small-image">
+            <img src="assets/images/products/MixB.png" alt="" />
+          </div>
+          <div><h4>Mix B</h4></div>
+          <div class="line"></div>
+          <div><h4>Rp 225.000</h4></div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-gallery" id="galery" style="padding: 70px 0; background: #000;">
+      <div class="menu-title" style="text-align: center; margin-bottom: 50px;">
+        <section style="color: #64748b; font-weight: 500; letter-spacing: 3px; font-size: 13px;">CARA PEMESANAN</section>
+        <h2 style="color: #fff; font-size: 28px; font-weight: 600; margin-top: 5px; letter-spacing: 1px;">4 Langkah Mudah</h2>
+        <hr style="border: none; border-top: 2px solid #fff; width: 40px; margin: 15px auto 0;" />
+      </div>
+
+      <div class="gallery-flex" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+        
+        <div style="flex: 1; min-width: 220px; background: transparent; border: 1px solid #2d2d2d; padding: 30px 20px; border-radius: 6px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <div style="background: #fff; color: #000; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-bottom: 20px; font-size: 13px;">1</div>
+          <i class="fa-solid fa-list-check" style="font-size: 28px; color: #fff; margin-bottom: 15px;"></i>
+          <h3 style="color: #fff; margin-bottom: 10px; font-size: 16px; font-weight: 500;">Pilih Menu</h3>
+          <p style="color: #888; font-size: 13px; line-height: 1.5; margin-bottom: 0;">Pilih varian gorengan atau paket acara yang diinginkan.</p>
+        </div>
+
+        <div style="flex: 1; min-width: 220px; background: transparent; border: 1px solid #2d2d2d; padding: 30px 20px; border-radius: 6px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <div style="background: #fff; color: #000; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-bottom: 20px; font-size: 13px;">2</div>
+          <i class="fa-solid fa-cart-shopping" style="font-size: 28px; color: #fff; margin-bottom: 15px;"></i>
+          <h3 style="color: #fff; margin-bottom: 10px; font-size: 16px; font-weight: 500;">Isi Keranjang</h3>
+          <p style="color: #888; font-size: 13px; line-height: 1.5; margin-bottom: 0;">Atur jumlah porsi jajanan sesuai kebutuhan pesanan Anda.</p>
+        </div>
+
+        <div style="flex: 1; min-width: 220px; background: transparent; border: 1px solid #2d2d2d; padding: 30px 20px; border-radius: 6px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <div style="background: #fff; color: #000; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-bottom: 20px; font-size: 13px;">3</div>
+          <i class="fa-brands fa-whatsapp" style="font-size: 30px; color: #25d366; margin-bottom: 15px;"></i>
+          <h3 style="color: #fff; margin-bottom: 10px; font-size: 16px; font-weight: 500;">Kirim via WA</h3>
+          <p style="color: #888; font-size: 13px; line-height: 1.5; margin-bottom: 0;">Klik checkout untuk mengirim rekap pesanan otomatis ke admin.</p>
+        </div>
+
+        <div style="flex: 1; min-width: 220px; background: transparent; border: 1px solid #2d2d2d; padding: 30px 20px; border-radius: 6px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <div style="background: #fff; color: #000; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-bottom: 20px; font-size: 13px;">4</div>
+          <i class="fa-solid fa-bag-shopping" style="font-size: 28px; color: #fff; margin-bottom: 15px;"></i>
+          <h3 style="color: #fff; margin-bottom: 10px; font-size: 16px; font-weight: 500;">Siap Diambil</h3>
+          <p style="color: #888; font-size: 13px; line-height: 1.5; margin-bottom: 0;">Pesanan disiapkan hangat dan bisa langsung diambil di lokasi.</p>
+        </div>
+
+      </div>
+    </div>
+    <div class="bg-about" id="services">
+      <div class="about-flex">
+        <div class="about1">
+          <div>
+            <img
+              src="assets/images/others/left-footer-image.png"
+              alt="footer-image-2"
+            />
+          </div>
+          <div class="about1-txt">
+            <h3 style="letter-spacing: 2px">Cara Pemesanan</h3>
+            <div class="txt-inside">
+              <section>Melalui WhatsApp</section>
+              <section>085264578898</section>
+            </div>
+            <div class="txt-inside">
+              <section>Melalui Outlet</section>
+              <section class="text-end">
+                Tersedia 1 lokasi outlet di Pekanbaru
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="about1">
+          <div>
+            <img
+              src="assets/images/others/right-footer-image.png"
+              alt="footer-image-2"
+            />
+          </div>
+          <div class="about1-txt">
+            <h3 style="letter-spacing: 2px">Jam Operasional</h3>
+            <div class="txt-inside">
+              <section>Setiap Hari</section>
+              <section>09.00 - 21.00 WIB</section>
+            </div>
+            <div class="txt-inside">
+              <section>Hari Jum'at</section>
+              <section>13.00 - 21.00 WIB</section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq" id="faq" style="max-width: 90%; margin: 0 auto">
+      <h2 class="faq-title">Pertanyaan yang Sering di Tanyakan</h2>
+      <div
+        class="accordion"
+        style="
+          --bs-accordion-bg: #edf2f7;
+          --bs-accordion-color: #000;
+          --bs-accordion-border-color: #c7a17a;
+          --bs-accordion-btn-color: #edf2f7;
+          --bs-accordion-active-bg: #c7a17a;
+          --bs-accordion-btn-focus-box-shadow: none;
+        "
+        id="faq"
+      >
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne"
+            >
+              Apa saja produk yang tersedia di Laris Barokah?
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Kami menyediakan aneka gorengan, jajanan pasar, kue basah, dan paket snack box untuk berbagai acara.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+              aria-expanded="false"
+              aria-controls="collapseTwo"
+            >
+              Bagaimana cara melakukan pemesanan?
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              <strong>Ya,</strong> Pilih Produk yang diinginkan, masukkan ke keranjang, isi data pemesan, kemudian klik Checkout ke WhatsApp.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+              aria-expanded="false"
+              aria-controls="collapseThree"
+            >
+              Apakah menerima pesanan dalam jumlah banyak?
+            </button>
+          </h2>
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Ya. Kami melayani pesanan untuk rapat, arisan, pengajian, ulang tahun, dan berbagai acara lainnya.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseFour"
+              aria-expanded="false"
+              aria-controls="collapseFour"
+            >
+              Berapa minimal pemesanan paket?
+            </button>
+          </h2>
+          <div
+            id="collapseFour"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              <strong>Ya,</strong> Paket dapat dipesan mulai dari 25 pcs sesuai pilihan paket yang tersedia.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseFive"
+              aria-expanded="false"
+              aria-controls="collapseFive"
+            >
+              Kapan pesanan bisa diambil?
+            </button>
+          </h2>
+          <div
+            id="collapseFive"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Pelanggan dapat menentukan sendiri tanggal dan jam pengambilan saat melakukan checkout.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseSix"
+              aria-expanded="false"
+              aria-controls="collapseSix"
+            >
+              Bagaimana metode pembayaran?
+            </button>
+          </h2>
+          <div
+            id="collapseSix"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              <strong>Ya, </strong> Pembayaran dilakukan sesuai kesepakatan melalui WhatsApp setelah pesanan dikonfirmasi.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseSeven"
+              aria-expanded="false"
+              aria-controls="collapseSeven"
+            >
+              Apakah menerima pesanan mendadak?
+            </button>
+          </h2>
+          <div
+            id="collapseSeven"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Pilih produk yang diinginkan, tambahkan ke keranjang, isi data pemesan, kemudian klik tombol Checkout ke WhatsApp untuk mengirim pesanan kepada admin.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseEight"
+              aria-expanded="false"
+              aria-controls="collapseEight"
+            >
+              Jam berapa toko laris barokah buka?
+            </button>
+          </h2>
+          <div
+            id="collapseEight"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faq"
+          >
+            <div class="accordion-body">
+              Toko roti kami buka setiap hari mulai pukul 09.00 hingga 21.00
+              WIB. Untuk hari Jum'at buka pukul 13.00 hingga 21.00 WIB. Namun,
+              jam buka dapat berubah pada hari libur nasional.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container my-5 p-4 border rounded bg-white shadow-sm">
+    <h3 class="mb-4"><i class="fa-solid fa-cart-shopping text-warning"></i> Keranjang Belanja Anda</h3>
+    
+    <ul id="cart-items" class="list-group mb-3">
+        <li class="list-group-item text-muted text-center" id="empty-cart-msg">Keranjang masih kosong.</li>
+    </ul>
+    
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h5>Total Harga:</h5>
+        <h4 class="text-success" id="cart-total">Rp 0</h4>
+    </div>
+    
+    <button class="btn btn-success w-100 py-2 fw-bold" onclick="checkoutToWhatsApp()" id="checkout-btn" disabled>
+        <i class="fa-brands fa-whatsapp"></i> Kirim Pesanan via WhatsApp
+    </button>
+</div>
+
+    <div class="footer pb-3" id="about">
+      <div class="footer-flex">
+        <div class="footer-brand">
+          <div>
+            <h3
+              style="
+                font-family: 'Pushster', cursive;
+                font-weight: 700;
+                letter-spacing: 2px;
+              "
+            >
+              <i class="fa-solid fa-cookie-bite" style="color: #c7a17a"></i>&nbsp;Laris Barokah
+            </h3>
+          </div>
+          <section style="line-height: 1.45rem; margin-top: 10px">
+            Laris Barokah menyediakan aneka gorengan, jajanan pasar, kue basah,
+            serta paket snack box untuk berbagai acara seperti rapat, arisan,
+            pengajian, ulang tahun, dan hajatan. Seluruh produk dibuat setiap hari
+            dengan cita rasa rumahan dan bahan berkualitas.
+          </section>
+        </div>
+
+        <div class="flex-space-between" style="flex-wrap: wrap">
+          <div class="social-media">
+            <section>
+              <h3>Social Media</h3>
+              <span
+                ><a href="https://facebook.com"
+                  ><i class="fab fa-facebook-square"></i>&ensp;Facebook</a
+                ></span
+              >
+              <span
+                ><a href="https://instagram.com"
+                  ><i class="fab fa-instagram"></i>&ensp;Instagram</a
+                ></span
+              >
+              <span
+                ><a href="https://tiktok.com"
+                  ><i class="fab fa-tiktok"></i>&ensp;Tiktok</a
+                ></span
+              >
+            </section>
+          </div>
+
+          <div class="contact">
+            <section>
+              <h3>Kontak Kami</h3>
+              <span
+                ><a href="https://wa.me/6285264578898"
+                  ><i class="fab fa-whatsapp"></i>&ensp;085264578898</a
+                ></span
+              >
+              <span>
+                <a href="mailto:contact@azzamramdhani125@gmail.com"
+                  ><i class="fa-regular fa-envelope"></i
+                  >&ensp;contact@azzamramdhani125@gmail.com</a
+                ></span
+              >
+            </section>
+          </div>
+
+          <div class="legalitas">
+            <section>
+              <h3>Legalitas</h3>
+              <span
+                ><a href="javascript:void(0)"
+                  ><i class="fa-solid fa-file-signature"></i>&ensp;Syarat &
+                  Ketentuan</a
+                ></span
+              >
+              <span
+                ><a href="javascript:void(0)"
+                  ><i class="fa-solid fa-user-shield"></i>&ensp;Kebijakan
+                  Privasi</a
+                ></span
+              >
+            </section>
+          </div>
+
+          <div class="outlet">
+            <section>
+              <h3>Lokasi Outlet</h3>
+              <span
+                ><i class="fas fa-map-marker-alt"></i>&ensp;Jl. Thamrin No. 12,
+                Menteng, Jakarta Pusat, DKI Jakarta 10340</span
+              >
+              <span
+                ><i class="fas fa-map-marker-alt"></i>&ensp;Jl. Tunjungan No. 5,
+                Genteng, Kota Surabaya, Jawa Timur 60275</span
+              >
+              <span
+                ><i class="fas fa-map-marker-alt"></i>&ensp;Jl. Malioboro No. 21
+                Kelurahan Suryatmajan, Kecamatan Danurejan Yogyakarta, DI
+                Yogyakarta 55213</span
+              >
+              <span
+                ><i class="fas fa-map-marker-alt"></i>&ensp;Jl. Pemuda No. 25,
+                Kauman, Kec. Jepara, Kabupaten Jepara, Jawa Tengah 59417</span
+              >
+            </section>
+          </div>
+        </div>
+      </div>
+        <div class="text-center copyright" style="color: #edf2f7; margin-top: 4rem">
+        <p style="font-size: small">
+          Copyright 2026, All Right Reserved | 
+          <a href="login.html" style="color: #64748b; text-decoration: none; font-size: 11px; margin-left: 5px;"><i class="fa-solid fa-lock"></i> Area Admin</a>
+        </p>
+      </div>
+    </div>
+    <div id="floating-cart-btn" onclick="toggleCartPanel()" style="position: fixed; bottom: 30px; right: 30px; background: #fff; color: #000; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; cursor: pointer; box-shadow: 0 4px 15px rgba(255,255,255,0.2); z-index: 9999;">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span id="cart-badge" style="position: absolute; top: -5px; right: -5px; background: #ff3333; color: #fff; font-size: 12px; font-weight: bold; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; display: none;">0</span>
+    </div>
+
+    <div id="cart-panel" style="position: fixed; top: 0; right: -400px; width: 380px; height: 100vh; background: #0b0c10; border-left: 1px solid #2d2d2d; box-shadow: -5px 0 15px rgba(0,0,0,0.5); z-index: 10000; display: flex; flex-direction: column; transition: right 0.3s ease; padding: 25px; box-sizing: border-box;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 1px solid #2d2d2d; padding-bottom: 15px;">
+        <h3 style="color: #fff; margin: 0; font-size: 20px; font-weight: 600;">Keranjang Belanja</h3>
+        <i class="fa-solid fa-xmark" onclick="toggleCartPanel()" style="color: #888; font-size: 22px; cursor: pointer;"></i>
+      </div>
+      
+      <div id="cart-items-container" style="flex: 1; overflow-y: auto; margin-bottom: 20px;">
+        <p id="empty-cart-text" style="color: #555; text-align: center; margin-top: 40px; font-size: 14px;">Keranjang Anda kosong.</p>
+      </div>
+
+      <div style="border-top: 1px solid #2d2d2d; padding-top: 20px;">
+        <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:20px;">
+
+          <input
+            type="text"
+            id="customer-name"
+            placeholder="Nama Pelanggan"
+            style="background:#111216; border:1px solid #2d2d2d; color:#fff;
+            padding:12px; border-radius:6px; outline:none;"
+          >
+
+          <input
+            type="tel"
+            id="customer-phone"
+            placeholder="Nomor HP"
+            style="background:#111216; border:1px solid #2d2d2d; color:#fff;
+            padding:12px; border-radius:6px; outline:none;"
+          >
+
+          <input
+            type="date"
+            id="pickup-date"
+            style="background:#111216; border:1px solid #2d2d2d; color:#fff;
+            padding:12px; border-radius:6px; outline:none;"
+          >
+
+          <input
+            type="time"
+            id="pickup-time"
+            style="background:#111216; border:1px solid #2d2d2d; color:#fff;
+            padding:12px; border-radius:6px; outline:none;"
+          >
+
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+          <span style="color: #888; font-size: 14px;">Total Pembayaran:</span>
+          <span id="cart-total-price" style="color: #fff; font-size: 20px; font-weight: bold;">Rp 0</span>
+        </div>
+        <button onclick="checkoutWhatsApp()" style="width: 100%; background: #fff; color: #000; border: none; padding: 14px; border-radius: 6px; font-weight: bold; font-size: 15px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px;">
+          <i class="fa-brands fa-whatsapp" style="font-size: 18px;"></i> Checkout ke WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <script src="assets/js/mixitup.min.js"></script>
+    <script>
+      var mixer = mixitup(".consts");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+      function setActive(element) {
+        const links = document.querySelectorAll(".link-menu");
+        links.forEach((link) => link.classList.remove("active"));
+        element.classList.add("active");
+      }
+
+      function getGreeting() {
+        const hour = new Date().getHours();
+        if (hour >= 4 && hour < 12) {
+          return "selamat pagi";
+        } else if (hour >= 12 && hour < 15) {
+          return "selamat siang";
+        } else if (hour >= 15 && hour < 18) {
+          return "selamat sore";
+        } else {
+          return "selamat malam";
+        }
+      }
+
+      function sendWhatsAppMessage(button) {
+        const productName = button
+          .closest(".shop1")
+          .querySelector("h2").innerText;
+        const greeting = getGreeting();
+        const message = `Halo ${greeting}, saya mau beli roti *${productName}*.`;
+        const phoneNumber = "628123456789";
+        const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
+          message
+        )}`;
+        window.open(whatsappURL, "_blank");
+      }
+
+      function scrollToSection(event, sectionId, element) {
+        event.preventDefault();
+
+        const links = document.querySelectorAll("a");
+        links.forEach((link) => link.classList.remove("active"));
+
+        const activeLink = document.getElementById(element);
+        if (activeLink) {
+          activeLink.classList.add("active");
+        }
+
+        const targetElement = document.getElementById(sectionId);
+        const offset = -80;
+        const elementPosition =
+          targetElement.getBoundingClientRect().top + window.pageYOffset;
+        const offsetPosition = elementPosition + offset;
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: "smooth",
+        });
+      }
+    </script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+
+          const menuData =
+              JSON.parse(localStorage.getItem("admin_menu_items")) || [];
+
+          document.querySelectorAll(".shop1").forEach(card => {
+
+              const title = card.querySelector("h2");
+              const button = card.querySelector("button");
+
+              if (!title || !button) return;
+
+              const productName = title.innerText.trim();
+
+              const productAdmin = menuData.find(
+                  item => item.name === productName
+              );
+
+              if (productAdmin && productAdmin.status === "Habis") {
+
+                  button.disabled = true;
+                  button.innerHTML =
+                  '<i class="fa-solid fa-circle-xmark"></i>&ensp;Stok Habis';
+                  button.style.background = "#dc3545";
+                  button.style.cursor = "not-allowed";
+                  button.style.opacity = "0.8";
+
+              }
+
+          });
+
+      });
+    </script>
+  </body>
+</html>

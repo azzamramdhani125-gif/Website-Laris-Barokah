@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin - Laris Barokah</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: #000; color: #fff; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 20px; }
+    .login-container { width: 100%; max-width: 400px; background: #0b0c10; border: 1px solid #2d2d2d; padding: 40px 30px; border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
+    h2 { font-size: 26px; font-weight: 600; margin-bottom: 8px; text-align: center; letter-spacing: 0.5px; }
+    .subtitle { color: #64748b; font-size: 14px; text-align: center; margin-bottom: 30px; }
+    .form-group { margin-bottom: 20px; position: relative; }
+    label { display: block; color: #cbd5e1; font-size: 13px; font-weight: 500; margin-bottom: 8px; }
+    .input-wrapper { position: relative; display: flex; align-items: center; }
+    .input-wrapper i { position: absolute; left: 15px; color: #64748b; font-size: 16px; }
+    .input-wrapper input { width: 100%; background: transparent; border: 1px solid #2d2d2d; padding: 12px 15px 12px 45px; border-radius: 6px; color: #fff; font-size: 14px; outline: none; transition: border-color 0.2s; }
+    .input-wrapper input:focus { border-color: #fff; }
+    .btn-submit { width: 100%; background: #fff; color: #000; border: none; padding: 12px; border-radius: 6px; font-size: 15px; font-weight: 600; cursor: pointer; margin-top: 10px; transition: background 0.2s; }
+    .btn-submit:hover { background: #e6e6e6; }
+    .demo-account { margin-top: 25px; border-top: 1px dashed #2d2d2d; padding-top: 20px; }
+    .demo-title { text-align: center; color: #64748b; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 15px; }
+    .demo-box { display: flex; align-items: center; background: #111216; border: 1px solid #2d2d2d; padding: 12px; border-radius: 6px; cursor: pointer; transition: background 0.2s; margin-bottom: 8px; }
+    .demo-box:hover { background: #1c1d24; }
+    .demo-avatar { width: 32px; height: 32px; background: #fff; color: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 12px; margin-right: 12px; }
+    .demo-info h4 { font-size: 13px; font-weight: 500; color: #fff; }
+    .demo-info p { font-size: 11px; color: #64748b; margin-top: 2px; }
+    .error-msg { color: #ff3333; font-size: 12px; margin-top: 10px; text-align: center; display: none; }
+
+    .back-home {
+    text-align: center;
+    margin-top: 18px;
+    }
+
+    .back-home a {
+    color: #c8a27a;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    }
+
+    .back-home a:hover {
+    color: #e0b88c;
+    transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <h2>Selamat Datang</h2>
+    <div class="subtitle">Silakan login dengan akun Anda</div>
+
+    <form id="loginForm" onsubmit="handleLogin(event)">
+      <div class="form-group">
+        <label>Username</label>
+        <div class="input-wrapper">
+          <i class="fa-solid fa-user"></i>
+          <input type="text" id="username" placeholder="Masukkan username" required>
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label>Password</label>
+        <div class="input-wrapper">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" id="password" placeholder="Masukkan password" required>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-submit">Masuk ke Sistem</button>
+
+        <div class="back-home">
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Kembali ke Beranda
+            </a>
+        </div>
+
+        <div id="errorBox" class="error-msg">Username atau password salah!</div>
+    </form>
+
+    <div class="demo-account">
+      <div class="demo-title">Akun Demo (Klik Autocomplete)</div>
+      <div class="demo-box" onclick="fillDemo('admin', 'admin123')">
+        <div class="demo-avatar">A</div>
+        <div class="demo-info">
+          <h4>Utama / Kepala Pusat</h4>
+          <p>admin / admin123</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function fillDemo(user, pass) {
+      document.getElementById('username').value = user;
+      document.getElementById('password').value = pass;
+      document.getElementById('errorBox').style.display = 'none';
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('password').value;
+      const errorBox = document.getElementById('errorBox');
+
+      if (user === 'admin' && pass === 'admin123') {
+        localStorage.setItem('isLoggedIn', 'true');
+        window.location.href = 'admin.html';
+      } else {
+        errorBox.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>
